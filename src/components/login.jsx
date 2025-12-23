@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useAuth } from '../contexts/AuthContext'
+import { useAuth } from '../contexts/auth'
 import { Box, Button, TextField, Typography, Paper } from '@mui/material'
 
 

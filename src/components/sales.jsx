@@ -16,7 +16,7 @@ TextField,
 MenuItem
 } from '@mui/material'
 import { supabase } from '../lib/supabase'
-import { useProducts } from '../contexts/ProductsContext'
+import { useProducts } from '../contexts/products'
 
 
 

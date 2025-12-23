@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Box, Button, MenuItem, TextField, Typography } from '@mui/material'
 import { supabase } from '../lib/supabase'
-import { useProducts } from '../contexts/ProductsContext'
+import { useProducts } from '../contexts/products'
 
 
 export function StockEntry() {
